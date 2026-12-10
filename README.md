@@ -127,8 +127,8 @@ Python, PyTorch, torchvision, YOLOv5, OpenCV, scikit-learn, pandas, Streamlit, P
 
 ## Authors
 
-- **Faith Mwangi**, final-year BSc Data Science and Analytics, USIU-Africa
-- **Yahya Mohammed**, USIU-Africa
+- **Faith Mwangi**
+- **Yahya Mohammed**
 
 ## License
 
