@@ -1,0 +1,19 @@
+# data and models are not stored in git
+data/
+*.pt
+*.pth
+*.zip
+registry.pt
+yolov5/
+runs/
+
+# secrets
+.env
+*.key
+
+# python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

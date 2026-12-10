@@ -1,0 +1,13 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+pillow
+opencv-python-headless
+scikit-learn
+matplotlib
+seaborn
+plotly
+pyyaml
+streamlit>=1.46
+roboflow
