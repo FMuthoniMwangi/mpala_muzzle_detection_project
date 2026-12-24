@@ -17,3 +17,17 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .DS_Store
+
+# Backend generated and private files
+backend/.env
+backend/venv/
+backend/uploads/
+backend/models/
+backend/yolov5/
+backend/*.jpg
+backend/*.jpeg
+backend/*.png
+
+# Frontend generated files
+mpala-app/node_modules/
+mpala-app/dist/
