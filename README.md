@@ -2,7 +2,36 @@
 
 **Muzzle Pattern Analysis and Livestock Authentication.** A deep learning pipeline that finds a cow's muzzle in a photo, enhances the ridge pattern, and identifies the animal, including animals the model has never seen.
 
-Built by **Faith Mwangi** and **Yahya Mohammed** (USIU-Africa) for a Deep Learning for Computer Vision term project.
+Built by **Faith Mwangi** and **Yahya Mohammed** (USIU-Africa) for a Deep Learning for Computer Vision term project.'
+
+Project Presentation
+
+View the MPALA Project Application Demonstration
+
+A web-based livestock management application that brings biometric cattle identification and farm record management together.
+
+Built with React (Vite), FastAPI and PostgreSQL, the application includes:
+
+### Application Demonstration
+
+[View the MPALA Application Demonstration](https://canva.link/14kbbb4ahfbazjr)
+
+**Dashboard**
+
+![MPALA Dashboard](mpala-app/display/Screenshot%202026-12-24%20093737.png)
+
+**Cattle Identification**
+
+![MPALA Cattle Identification](mpala-app/display/Screenshot%202026-12-24%20093756.png)
+
+**Animal Registry**
+
+![MPALA Animal Registry](mpala-app/display/Screenshot%202026-12-24%20093813.png)
+
+**Health Records**
+
+![MPALA Health Records](mpala-app/display/Screenshot%202026-12-24%20093827.png)
+
 
 ![Project poster](figures/poster_preview.jpg)
 
