@@ -4,15 +4,14 @@
 
 Built by **Faith Mwangi** and **Yahya Mohammed** (USIU-Africa) for a Deep Learning for Computer Vision term project.'
 
-Project Presentation
-
-View the MPALA Project Application Demonstration
-
-A web-based livestock management application that brings biometric cattle identification and farm record management together.
 
 ## Why this project matters
 
 Ear tags and branding can injure cattle and can be lost or tampered with. A cow's muzzle has a unique pattern of beads and ridges, like a human fingerprint, so a photo can identify the animal without touching it.
+
+### Project Presentation
+
+A web-based livestock management application that brings biometric cattle identification and farm record management together.
 
 Built with React (Vite), FastAPI and PostgreSQL, the application includes:
 
