@@ -10,36 +10,29 @@ View the MPALA Project Application Demonstration
 
 A web-based livestock management application that brings biometric cattle identification and farm record management together.
 
+## Why this project matters
+
+Ear tags and branding can injure cattle and can be lost or tampered with. A cow's muzzle has a unique pattern of beads and ridges, like a human fingerprint, so a photo can identify the animal without touching it.
+
 Built with React (Vite), FastAPI and PostgreSQL, the application includes:
 
 ### Application Demonstration
 
 [View the MPALA Application Demonstration](https://canva.link/14kbbb4ahfbazjr)
 
-**Dashboard**
+The application provides:
 
-![MPALA Dashboard](mpala-app/display/Screenshot%202026-12-24%20093737.png)
+### Completed Features
+- **Dashboard:** Overview of registered cattle and muzzle image records.
+- **Cattle Identification:** Upload muzzle photographs and view biometric matching results.
+- **Animal Registry:** Register cattle, manage profiles and upload muzzle photographs.
 
-**Cattle Identification**
+### Features In Progress
+- **Health Records:** Development of vaccination, treatment and veterinary visit management.
+- **Ownership Transfers:** Development of cattle ownership transfer workflows.
+- **Notifications:** Development of system notification management.
+- **Settings:** Further development of application settings and account configuration.
 
-![MPALA Cattle Identification](mpala-app/display/Screenshot%202026-12-24%20093756.png)
-
-**Animal Registry**
-
-![MPALA Animal Registry](mpala-app/display/Screenshot%202026-12-24%20093813.png)
-
-**Health Records**
-
-![MPALA Health Records](mpala-app/display/Screenshot%202026-12-24%20093827.png)
-
-
-![Project poster](figures/poster_preview.jpg)
-
-[Full poster (PDF)](docs/MPALA_poster_A1.pdf)
-
-## Why this matters
-
-Ear tags and branding can injure cattle and can be lost or tampered with. A cow's muzzle has a unique pattern of beads and ridges, like a human fingerprint, so a photo can identify the animal without touching it.
 
 ## Headline results
 
